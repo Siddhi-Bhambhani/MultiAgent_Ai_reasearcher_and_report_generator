@@ -10,3 +10,4 @@ eval_runs/
 results.jsonl
 .env
 .DS_Store
+history/

@@ -1,0 +1,4 @@
+Variant,Runs ok,Correctness (1-5),Citations (1-5),Tokens/run,Peak prompt (tokens),Steps/run,Seconds/run,Est. cost $/run,Tokens vs baseline
+baseline,5/5,5.0,5.0,6595.2,2336.6,7.0,12.088,0.0011719999999999999,+0%
+critic,5/5,5.0,5.0,40514.0,12896.2,31.2,73.272,0.005742599999999999,+514%
+compact,5/5,5.0,5.0,4557.4,949.4,7.0,13.564000000000002,0.0008794,-31%
